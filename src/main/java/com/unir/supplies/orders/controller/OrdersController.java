@@ -19,12 +19,12 @@ public class OrdersController {
     private final GetOrdersService getOrdersService;
 
     @GetMapping("orders")
-    public ResponseEntity<GetOrdersResponseDto> getSupplies() {
+    public ResponseEntity<GetOrdersResponseDto> getRecentOrders() {
         return ResponseEntity.ok(getOrdersService.getRecentOrders());
     }
 
     @PostMapping("orders")
-    public ResponseEntity<CreateOrderResponseDto> createSupply(@RequestBody CreateOrderRequestDto request) {
+    public ResponseEntity<CreateOrderResponseDto> createOrder(@RequestBody CreateOrderRequestDto request) {
         return ResponseEntity.status(HttpStatus.CREATED).body(createOrdersService.createOrder(request));
     }
 }
