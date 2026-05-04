@@ -26,9 +26,6 @@ public class CreateOrdersService {
     private final SuppliesCatalogueFacade suppliesCatalogueFacade;
     private final OrderJpaRepository orderJpaRepository;
 
-    @Value("${suppliesCatalogue.url}")
-    private String suppliesCatalogueUrl;
-
     @Transactional
     public CreateOrderResponseDto createOrder(CreateOrderRequestDto request) {
 
